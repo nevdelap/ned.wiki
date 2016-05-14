@@ -1,5 +1,3 @@
-# ned
-
 ned is a bit like grep and a bit like sed, but not really. I use it to replace egrep, sed, and some bits of awk for the stuff I need to do.
 
 ## Release 0.1.8
