@@ -1,6 +1,6 @@
 ned is a bit like grep and a bit like sed, but not really. I use it to replace egrep, sed, and some bits of awk for the stuff I need to do.
 
-The commands on this page are just for convenient copy and paste. You can get them from https://github.com/nevdelap/ned/releases too.
+[There's](https://github.com/nevdelap/ned) the README.md, and the commands on this page are just for convenient copy and paste. You can get them from https://github.com/nevdelap/ned/releases too.
 
 ## Release 0.1.9
 
