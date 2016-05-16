@@ -7,19 +7,19 @@ There's the [README.md](https://github.com/nevdelap/ned), and the commands on th
 #### CentOS 7
 
 ```
-wget http://tinyurl.com/ned-centos7-0-1-9 -O ned
+sudo wget http://tinyurl.com/ned-centos7-0-1-9 -O /usr/local/bin/ned; sudo chmod +x /usr/local/bin/ned
 ```
 
 #### CentOS 6.6
 
 ```
-wget http://tinyurl.com/ned-centos6-0-1-9 -O ned
+sudo wget http://tinyurl.com/ned-centos6-0-1-9 -O /usr/local/bin/ned; sudo chmod +x /usr/local/bin/ned
 ```
 
 #### Ubuntu 16.04
 
 ```
-wget http://tinyurl.com/ned-ubuntu-0-1-9 -O ned
+sudo wget http://tinyurl.com/ned-ubuntu-0-1-9 -O /usr/local/bin/ned; sudo chmod +x /usr/local/bin/ned
 ```
 
 ## Release 0.1.8
@@ -29,11 +29,11 @@ This release is the first publicly available release, but it is really just so t
 #### CentOS 6.6
 
 ```
-wget http://tinyurl.com/ned-centos-0-1-8 -O ned
+sudo wget http://tinyurl.com/ned-centos-0-1-8 -O /usr/local/bin/ned; sudo chmod +x /usr/local/bin/ned
 ```
 
 #### Ubuntu 16.04
 
 ```
-wget http://tinyurl.com/ned-ubuntu-0-1-8 -O ned
+sudo wget http://tinyurl.com/ned-ubuntu-0-1-8 -O /usr/local/bin/ned; sudo chmod +x /usr/local/bin/ned
 ```
