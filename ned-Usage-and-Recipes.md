@@ -1,7 +1,10 @@
 ### Default options.
 Put default options into NED_DEFAULTS. This recurses by default, ignores non-ASCII, non-UTF-8 files, and always shows colors.
 ```
--Ru --colors=always
+# In Bash.
+export NED_DEFAULTS="-Ru --colors=always"
+# In FishShell.
+set -gx NED_DEFAULTS "-Ru --colors=always"
 ```
 
 ### Searching
