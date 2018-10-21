@@ -1,5 +1,5 @@
 ## ned Usage and Recipes
-See the Ned Usage section in the README for a description of all the options and their abbreviations: https://github.com/nevdelap/ned#ned-usage
+Examples in this page use long options for the options it is explaining, and short options for common options that are the same as those in grep that you probably already know. See the Ned Usage section in the README for a description of all the options and their abbreviations: https://github.com/nevdelap/ned#ned-usage
 ### Default Options
 Put default options into `NED_DEFAULTS`. This example causes `ned` to, by default, recurse, ignore non-ASCII/UTF-8 files, and always show colors.
 ```
@@ -42,6 +42,4 @@ The `--case-replacements` option turns on replacements that convert to UPPERCASE
 Use the `--include`, `--exclude`, and `--exclude-dir` options to ensure you are changing only the files that you intend to change. Especially that you don't accidentally nuke your `.git` directory. This example sets all h1's to Title Case in MadCap Flare topic and snippet files.
 ```
 > ned --whole-files --recursive --case-replacements --include '*.htm' --include '*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
-> # or...
-> ned -wR --case-replacements --include '*.htm' --include '*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
