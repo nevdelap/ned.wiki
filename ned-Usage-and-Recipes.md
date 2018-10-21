@@ -8,7 +8,7 @@ set -gx NED_DEFAULTS "-Ru --colors=always"
 ```
 ### Searching
 #### Using colors with less.
-Use the -R option on less to page through colored output.
+Use the `-R` option on `less` to page through colored output.
 ```
 ned --colors=always 'something' | less -R
 ```
