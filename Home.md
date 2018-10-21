@@ -20,7 +20,7 @@ Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set t
 > xrandr | ned eDP1 | ned -o ' ([0-9])+x' | ned -o '[0-9]'
 1920
 > # or...
-> xrandr | ned eDP1 | ned -ws --stdout '.* ([0-9]+)x.*' --replace '$1'
+> xrandr | ned eDP1 | ned --stdout '.* ([0-9]+)x.*' --replace '$1'
 1920
 >
 ```
