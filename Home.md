@@ -1,4 +1,5 @@
 ## ned Usage and Recipes
+See the Usage in the Readme for a description of all the options and their abbreviations: https://github.com/nevdelap/ned
 ### Default Options
 Put default options into `NED_DEFAULTS`. This example causes `ned` to, by default, recurse, ignore non-ASCII/UTF-8 files, and always show colors.
 ```
@@ -44,4 +45,3 @@ Use the `--include`, `--exclude`, and `--exclude-dir` options to ensure you are 
 > # or...
 > ned -wR --case-replacements --include '*.htm' --include '*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
-See the Usage in the Readme for a description of all the options and their abbreviations: https://github.com/nevdelap/ned
