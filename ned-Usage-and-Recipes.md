@@ -27,7 +27,8 @@ Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set t
 #### Replacing in a pipe line.
 To replace in stdin and send it to stdout use the `--stdout` option. This example is from a script that finds and extracts the id of a Wacom tablet's stylus to use in subsequent `xsetwacom` commands, since the ids can change each reboot.
 ```
-xsetwacom --list devices | ned -ws -i --stdout --colors=never '.*stylus[^\n]*?id: ([0-9]+).*' --replace '$1'
+> xsetwacom --list devices | ned -ws -i --stdout --colors=never '.*stylus[^\n]*?id: ([0-9]+).*' --replace '$1'
+19
 ```
 #### Convert h1's to Title Case where they might span multiple lines.
 The `--whole-files` option means matches are not line oriented - `.` matches newlines and the `.*?` can span lines, unlike `sed`, and we can do replacements, unlike `grep`.
