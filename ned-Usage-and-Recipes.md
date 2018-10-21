@@ -22,7 +22,7 @@ The `--whole-files` option means matches are not line oriented - `.` matches new
 
 The `--case-replacements` option turns on replacements that convert to uppercase, lowercase, title case, or sentence case, using `\U`, `\L`, `\I`, and `\F`, respectively. `\E` endes the case change. The option is off by default since most of the time is it not used. Unless you have a special need, or you are using it in a script, it shouldn't generally be put in `NED_DEFAULTS`.
 ```
-ned --whole-file --case-replacements --recursive '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
+ned --whole-file --recursive --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
 # or...
 ned -wR --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
