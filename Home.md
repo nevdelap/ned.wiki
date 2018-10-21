@@ -40,7 +40,7 @@ The `--case-replacements` option turns on replacements that convert to UPPERCASE
 
 Use the `--include`, `--exclude`, and `--exclude-dir` options to ensure you are changing only the files that you intend to change. Especially that you don't accidentally nuke your `.git` directory. This example sets all h1's to Title Case in MadCap Flare topic and snippet files.
 ```
-> ned --whole-files --recursive --case-replacements --include '*.htm' --include --'*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
+> ned --whole-files --recursive --case-replacements --include '*.htm' --include '*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
 > # or...
-> ned -wR --case-replacements --include '*.htm' --include --'*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
+> ned -wR --case-replacements --include '*.htm' --include '*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
