@@ -10,7 +10,7 @@ set -gx NED_DEFAULTS "-Ru --colors=always"
 #### Using colors with less.
 Use the `-R` option on `less` to page through colored output.
 ```
-ned --colors=always 'something' | less -R
+> ned --colors=always 'something' | less -R
 ```
 #### Using multiple neds in a pipe line.
 Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set to `never`, (for all but the last ned at least, depending on what you're trying to achieve). This example is from a script that needed to get the width of the eDP1 monitor, in fish.
@@ -21,6 +21,7 @@ Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set t
 > # or...
 > xrandr | ned eDP1 | ned -ws --stdout '.* ([0-9]+)x.*' --replace '$1'
 1920
+>
 ```
 ### Replacing/Bulk Editing
 **Tip**: Stage or commit changes before doing bulk edits so that you can reset and retry until you get the result you are looking for.
@@ -29,13 +30,14 @@ To replace in stdin and send it to stdout use the `--stdout` option. This exampl
 ```
 > xsetwacom --list devices | ned -ws -i --stdout --colors=never '.*stylus[^\n]*?id: ([0-9]+).*' --replace '$1'
 19
+>
 ```
 #### Convert h1's to Title Case where they might span multiple lines.
 The `--whole-files` option means matches are not line oriented - `.` matches newlines and the `.*?` can span lines, unlike `sed`, and we can do replacements, unlike `grep`.
 
 The `--case-replacements` option turns on replacements that convert to uppercase, lowercase, title case, or sentence case, using `\U`, `\L`, `\I`, and `\F`, respectively. `\E` endes the case change. The option is off by default since most of the time is it not used. Unless you have a special need, or you are using it in a script, it shouldn't generally be put in `NED_DEFAULTS`.
 ```
-ned --whole-files --recursive --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
-# or...
-ned -wR --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
+> ned --whole-files --recursive --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
+> # or...
+> ned -wR --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
