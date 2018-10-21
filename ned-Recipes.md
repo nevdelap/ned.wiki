@@ -1,5 +1,5 @@
 ### Default options.
-Put default options into NED_DEFAULTS.
+Put default options into NED_DEFAULTS. This recurses by default, ignores non-ASCII, non-UTF-8 files, and always shows colors.
 ```
 -Ru --colors=always
 ```
