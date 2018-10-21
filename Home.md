@@ -38,7 +38,7 @@ The `--whole-files` option means matches are not line oriented - `.` matches new
 
 The `--case-replacements` option turns on replacements that convert to UPPERCASE, lowercase, Title Case, or Sentence case, using `\U`, `\L`, `\I`, and `\F`, respectively. `\E` endes the case change. The option is off by default since most of the time is it not used. Unless you have a special need, or you are setting `NED_DEFAULTS` in a script, it shouldn't generally be put in `NED_DEFAULTS`.
 
-Use the include and exclude options to ensure you are only replacing in the files that you intend to.
+Use the include and exclude options to ensure you are only replacing in the files that you intend to. This example sets all h1's to Title Case in MadCap Flare topic and snippet files.
 ```
 > ned --whole-files --recursive --case-replacements --include '*.htm' --include --'*.flsnp' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
 > # or...
