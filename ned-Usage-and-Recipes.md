@@ -16,6 +16,8 @@ ned --colors=always 'something' | less -R
 Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set to `never`, (for all but the last ned at least, depending on what you're trying to achieve). This example is from a script that needed to get the width of the eDP1 monitor, in fish.
 ```
 set -x NED_DEFAULTS '-L'; xrandr | ned eDP1 | ned -o " ([0-9])+x" | ned -o "[0-9]"
+# or...
+set -x NED_DEFAULTS '-L'; xrandr | ned eDP1 | ned -ws --stdout ".* ([0-9]+)x.*" --replace '$1'
 ```
 ### Replacing/Bulk Editing
 **Tip**: Stage or commit changes before doing bulk edits so that you can reset and retry until you get the result you are looking for.
