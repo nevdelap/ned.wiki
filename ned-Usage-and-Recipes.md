@@ -36,8 +36,10 @@ To replace in stdin and send it to stdout use the `--stdout` option. This exampl
 The `--whole-files` option means matches are not line oriented - `.` matches newlines and the `.*?` can span lines, unlike `sed`, and we can do replacements, unlike `grep`.
 
 The `--case-replacements` option turns on replacements that convert to uppercase, lowercase, title case, or sentence case, using `\U`, `\L`, `\I`, and `\F`, respectively. `\E` endes the case change. The option is off by default since most of the time is it not used. Unless you have a special need, or you are using it in a script, it shouldn't generally be put in `NED_DEFAULTS`.
+
+Use the include and exclude options to ensure you are only replacing in the files that you intend to.
 ```
-> ned --whole-files --recursive --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
+> ned --whole-files --recursive --case-replacements --include '*.htm' --include --'*.flsnp' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3
 > # or...
-> ned -wR --case-replacements '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
+> ned -wR --case-replacements --include '*.htm' --include --'*.flsnp' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
