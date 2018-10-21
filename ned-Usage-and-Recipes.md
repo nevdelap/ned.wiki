@@ -13,7 +13,7 @@ Use the `-R` option on `less` to page through colored output.
 ned --colors=always 'something' | less -R
 ```
 #### Using multiple neds in a pipe line.
-Use `--no-line-numbers`, `(-L)`, and make sure `--colors` is not set or is set to `never`, (for all but the last ned at least, depending on what you're trying to achieve). This example is from a script that needed to get the width of the eDP1 monitor.
+Use `--no-line-numbers`, `(-L)`, and make sure `--colors` is not set or is set to `never`, (for all but the last ned at least, depending on what you're trying to achieve). This example is from a script that needed to get the width of the eDP1 monitor, in fish.
 ```
 set -x NED_DEFAULTS '-L'; xrandr | ned eDP1 | ned -o " ([0-9])+x" | ned -o "[0-9]"
 ```
