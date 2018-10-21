@@ -3,7 +3,7 @@ Put default options into `NED_DEFAULTS`. This example causes `ned` to, by defaul
 ```
 # In Bash.
 export NED_DEFAULTS="-Ru --colors=always"
-# In FishShell.
+# In Fish.
 set -gx NED_DEFAULTS "-Ru --colors=always"
 ```
 ### Searching
