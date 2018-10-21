@@ -35,7 +35,7 @@ To replace in stdin and send it to stdout use the `--stdout` option. This exampl
 >
 ```
 #### Bulk case changes, including where they might span multiple lines.
-The `--whole-files` option means matches are not line oriented - `.` matches newlines and the `.*?` can span lines, unlike `sed`, and we can do replacements, unlike `grep`.
+The `--whole-files` option means matches are not line oriented - `.` matches newlines and matches like `<p>.*?</p>` can span lines, unlike `sed`, and we can do replacements, unlike `grep`.
 
 The `--case-replacements` option turns on replacements that convert to UPPERCASE, lowercase, Title Case, or Sentence case, using `\U`, `\L`, `\I`, and `\F`, respectively. `\E` ends the case change. The option is off by default since most of the time is it not used. Unless you have a special need or you are setting `NED_DEFAULTS` in a script, it shouldn't generally be put in `NED_DEFAULTS`.
 
