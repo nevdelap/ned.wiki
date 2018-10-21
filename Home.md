@@ -1,7 +1,7 @@
 ## ned Usage and Recipes
 Examples in this page use long options for the options it is explaining, and short options for common options that are the same as those in grep that you probably already know. See the Ned Usage section in the README for a description of all the options and their abbreviations: https://github.com/nevdelap/ned#ned-usage
 ### Default Options
-Put default options into `NED_DEFAULTS`. This example causes `ned` to, by default, recurse, ignore non-ASCII/UTF-8 files, and always show colors.
+Put default options into `NED_DEFAULTS`. This example causes `ned` to, by default, recurse, ignore non-ASCII/UTF-8 files, (`--ignore-non-utf8`), and always show colors.
 ```
 # In bash.
 export NED_DEFAULTS='-Ru --colors=always'
