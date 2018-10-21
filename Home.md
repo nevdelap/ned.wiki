@@ -44,3 +44,4 @@ Use the `--include`, `--exclude`, and `--exclude-dir` options to ensure you are 
 > # or...
 > ned -wR --case-replacements --include '*.htm' --include '*.flsnp' --exclude-dir '.git' '(<h1>)(.*?)(</h1>)' --replace '$1\I$2\E$3'
 ```
+See the Usage in the Readme for a description of all the options and their abbreviations: https://github.com/nevdelap/ned
