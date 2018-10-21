@@ -1,9 +1,9 @@
 ### Default options.
 Put default options into `NED_DEFAULTS`. This example causes `ned` to, by default, recurse, ignore non-ASCII, non-UTF-8 files, and always show colors.
 ```
-# In Bash.
+# In bash.
 export NED_DEFAULTS="-Ru --colors=always"
-# In Fish.
+# In fish.
 set -gx NED_DEFAULTS "-Ru --colors=always"
 ```
 ### Searching
