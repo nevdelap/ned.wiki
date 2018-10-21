@@ -15,7 +15,7 @@ ned --colors=always 'something' | less -R
 ```
 
 ### Replacing/Bulk Editing
-Stage or commit changes before doing bulk edits so that you can undo and retry until you get the result you are looking for.
+Stage or commit changes before doing bulk edits so that you can reset and retry until you get the result you are looking for.
 
 #### Convert h1's to Title Case where they might span multiple lines.
 The --case-replacements option turns on replacements that convert to uppercase, lowercase, title case, or sentence case, using \U, \L, \I, and \F, respectively. \E endes the case change. The option is off by default since most of the time is it not used so it is faster to avoid it.
