@@ -20,7 +20,7 @@ set -x NED_DEFAULTS '-L'; xrandr | ned eDP1 | ned -o " ([0-9])+x" | ned -o "[0-9
 ### Replacing/Bulk Editing
 **Tip**: Stage or commit changes before doing bulk edits so that you can reset and retry until you get the result you are looking for.
 #### Replacing in a pipe line.
-To replace in stdin and send it to stdout use the `--stdout` option. This example is from a script that finds and extracts the id of a a wacom stylus to use in subsequent `xsetwacom` commands, since the ids can change each reboot.
+To replace in stdin and send it to stdout use the `--stdout` option. This example is from a script that finds and extracts the id of a Wacom tablet's stylus to use in subsequent `xsetwacom` commands, since the ids can change each reboot.
 ```
 xsetwacom --list devices | ned -ws -i --stdout --colors=never '.*stylus[^\n]*?id: ([0-9]+).*' --replace '$1'
 ```
