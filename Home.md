@@ -1,5 +1,5 @@
 ## ned Usage and Recipes
-See the Ned Usage in the README for a description of all the options and their abbreviations: https://github.com/nevdelap/ned
+See the Ned Usage in the README for a description of all the options and their abbreviations: https://github.com/nevdelap/ned#ned-usage
 ### Default Options
 Put default options into `NED_DEFAULTS`. This example causes `ned` to, by default, recurse, ignore non-ASCII/UTF-8 files, and always show colors.
 ```
