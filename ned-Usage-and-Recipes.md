@@ -6,17 +6,19 @@ export NED_DEFAULTS="-Ru --colors=always"
 # In FishShell.
 set -gx NED_DEFAULTS "-Ru --colors=always"
 ```
-
 ### Searching
 #### Using colors with less.
 Use the -R option on less to page through colored output.
 ```
 ned --colors=always 'something' | less -R
 ```
-
+#### Using ned in a pipe line.
+Use `--no-line-numbers`, `(-L)`, and make sure `--colors` is no set or is set to `never`. This example is from a script that needed to get the width of the eDP1 monitor.
+```
+set -x NED_DEFAULTS '-L'; xrandr | ned eDP1 | ned -o " ([0-9])+x" | ned -o "[0-9]"
+```
 ### Replacing/Bulk Editing
 Stage or commit changes before doing bulk edits so that you can reset and retry until you get the result you are looking for.
-
 #### Convert h1's to Title Case where they might span multiple lines.
 The `--whole-files` option means matches are not line oriented - `.` matches newlines and the `.*?` can span lines, unlike `sed`, and we can do replacements, unlike `grep`.
 
