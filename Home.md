@@ -1,5 +1,6 @@
 ## ned Usage and Recipes
-The examples in this page use long options for the options it is explaining, and short options for common options that are the same as those in grep that you probably already know. See the [`ned` Usage](https://github.com/nevdelap/ned#ned-usage) section in the README for a description of all the options and their abbreviations.
+The examples in this page use long options for the options it is explaining, and short options for common options that are the same as those in grep that you probably already know. See the [`ned` Usage](https://github.com/nevdelap/ned#ned-usage) section in the README for a description of all the options and their abbreviations and the [TL;DR](https://github.com/nevdelap/ned#tldr) section for a list of examples.
+
 ### Default Options
 Put default options into `NED_DEFAULTS`. This example causes `ned`, by default, to recurse, to ignore non-ASCII/UTF-8 files, (`--ignore-non-utf8`), and to always show colors.
 ```
