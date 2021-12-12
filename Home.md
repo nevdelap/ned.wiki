@@ -29,7 +29,7 @@ Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set t
 ### Replacing/Bulk Editing
 **Tip**: Stage or commit any existing changes before doing bulk edits so that you can reset and retry until you get the result you are looking for.
 #### Replacing in a pipe line.
-To replace in stdin and send it to stdout use the `--stdout` option. This example is from a script that finds and extracts the id of a Wacom tablet's stylus that it uses in subsequent `xsetwacom` commands, since the ids can change with each reboot.
+To replace in stdin and send it to stdout use the `--stdout` option. *Update*: this is the default behaviour when reading for stdin from version 1.3.0. This example is from a script that finds and extracts the id of a Wacom tablet's stylus that it uses in subsequent `xsetwacom` commands, since the ids can change with each reboot.
 ```
 > xsetwacom --list devices | ned -ws -i --stdout --colors=never '.*stylus[^\n]*?id: ([0-9]+).*' --replace '$1'
 19
