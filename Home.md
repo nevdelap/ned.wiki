@@ -19,7 +19,7 @@ Use the `-R` option on `less` to page through colored output.
 Use `--no-line-numbers`, (`-L`), and make sure `--colors` is not set or is set to `never`, (for all but the last ned at least, depending on what you're trying to achieve). This example is from a script that needed to get the width of the eDP1 monitor, in the [fish shell](https://fishshell.com).
 ```
 > set -x NED_DEFAULTS '-L'
-> xrandr | ned eDP1 | ned -o ' ([0-9])+x' | ned -o '[0-9]'
+> xrandr | ned eDP1 | ned -g 1 ' ([0-9])+x'
 1920
 > # or...
 > xrandr | ned eDP1 | ned --stdout '.* ([0-9]+)x.*' --replace '$1'
